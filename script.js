@@ -5,7 +5,7 @@ document.getElementById('signInForm').addEventListener('submit', function(e) {
     const email = document.getElementById('email').value;
     const password = document.getElementById('password').value;
     
-    // Add loading animation
+    // Add loading animation page
     button.textContent = '';
     button.classList.add('loading');
     

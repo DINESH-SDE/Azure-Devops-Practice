@@ -44,6 +44,7 @@ h2 {
     color: #333;
     font-size: 28px;
     animation: fadeIn 1s ease-out 0.3s both;
+    font-weight: normal;
 }
 
 @keyframes fadeIn {
